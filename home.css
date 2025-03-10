@@ -1,0 +1,395 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* Light Grey Background */
+    color: #333; /* Dark Grey Text */
+    line-height: 1.6;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1a2634; /* Navy Blue */
+    padding: 20px 0;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+    text-transform: uppercase;
+}
+
+.navbar a:hover {
+    color: #ffc107; /* Gold for Hover */
+}
+
+/* Header Section */
+.header-section {
+    background: url('HOME_PAGE_IMAGE/BACKGROUND.jpg') no-repeat center center/cover; /* Replace with your image URL */
+    color: white;
+    padding: 120px 0;
+    text-align: center;
+}
+.head {
+    animation: fadeInText 1s ease-out;
+}
+
+.subhead {
+    animation: fadeInText 1s ease-out;
+}
+
+/* Keyframes for fadeInText animation */
+@keyframes fadeInText {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.header-section h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: #ffc107; /* Gold for Header */
+}
+
+.header-section p {
+    font-size: 1.3em;
+
+    margin-bottom: 30px;
+    color: #f1f1f1; /* Light Grey Text */
+}
+
+.cta-button {
+    background-color: #ffc107; /* Gold */
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+    animation: fadeInText 2s ease-out;
+}
+@keyframes fadeInText {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cta-button:hover {
+    background-color: #e68900; /* Darker Gold */
+}
+
+/* Services Section */
+#services {
+    padding: 80px 0;
+    background-color: #ffffff; /* White */
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 2.5em;
+    color: #1a2634; /* Navy Blue */
+    margin-bottom: 30px;
+}
+
+.service-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.service-item {
+    width: 30%;
+    background-color: #f9f9f9; /* Very Light Grey */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item img {
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.service-item h3 {
+    font-size: 1.8em;
+    margin-top: 20px;
+    color: #1a2634; /* Navy Blue */
+}
+
+.service-item p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #666; /* Dark Grey */
+}
+.service-item a {
+    color: #ffffff;
+}
+.service-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Project Showcase Section */
+#projects {
+    padding: 80px 0;
+    background-color: #f4f4f4; /* Light Grey */
+    text-align: center;
+}
+.project-item a {
+    color: #ffffff;
+}
+#projects h2 {
+    font-size: 2.5em;
+    color: #1a2634; /* Navy Blue */
+    margin-bottom: 30px;
+}
+
+.project-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.project-item {
+    width: 30%;
+    background-color: #ffffff; /* White */
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-item img {
+    width: 100%;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.project-item h3 {
+    margin-top: 15px;
+    font-size: 1.5em;
+    color: #1a2634; /* Navy Blue */
+}
+
+.project-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.project-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Call to Action Section */
+.cta-section {
+    background-image: url(HOME_PAGE_IMAGE/ready_background.jpg);
+    background-size: cover;
+    background-position: center center;
+    /* background-color: #1a2634; Navy Blue */
+    color: rgb(0, 0, 0);
+    padding: 50px 0;
+    text-align: center;
+    /* opacity: 0.8; Adjust opacity as needed */
+}
+
+.cta-section h2 {
+    margin-top: 50.7px;
+    font-size: 2.8em;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    background-color: #ffc107; /* Gold */
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.2em;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e68900; /* Darker Gold */
+}
+
+/* Testimonials Section */
+#testimonials {
+    padding: 80px 0;
+    background-color: #ffffff; /* White */
+    text-align: center;
+}
+
+#testimonials h2 {
+    font-size: 2.5em;
+    color: #1a2634; /* Navy Blue */
+    margin-bottom: 30px;
+}
+
+.testimonial-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.testimonial-item {
+    width: 45%;
+    background-color: #f9f9f9; /* Light Grey */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    font-size: 1.1em;
+}
+
+.testimonial-item h4 {
+    font-size: 1.2em;
+    margin-top: 15px;
+    color: #1a2634; /* Navy Blue */
+}
+
+/* FAQ Section */
+#faq {
+    padding: 80px 0;
+    background-color: #f4f4f4; /* Light Grey */
+    text-align: center;
+}
+
+#faq h2 {
+    font-size: 2.5em;
+    color: #1a2634; /* Navy Blue */
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    background-color: #ffffff; /* White */
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.faq-item h3 {
+    font-size: 1.6em;
+    color: #ffc107; /* Gold */
+}
+
+.faq-item p {
+    font-size: 1.1em;
+    color: #555; /* Dark Grey */
+}
+
+/* Contact Form Section */
+#contact {
+    background-image: url(HOME_PAGE_IMAGE/contact_.png);
+    background-position: center center;
+    background-size: cover;
+    padding: 80px 0;
+    background-color: #ffffff; /* White */
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.input input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    box-sizing: border-box;/* this box-sizing is used to fix the boxes in the other boxes */
+    font-size: 1em;
+    border-color: rgb(4, 3, 48);
+    box-shadow: 2px;
+    margin: 5px 0px 10px;
+}
+.input{
+    border-color:rgb(0, 0, 0) ;
+}
+#contact h2 {
+    font-size: 2.5em;
+    color: rgb(3, 3, 66); /* Navy Blue */
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: rgb(0, 0, 0,0.2); /* Light Grey */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #333; /* Dark Grey */
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1em;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+form button {
+    background-color: #ffc107; /* Gold */
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+
+}
+
+form button:hover {
+    background-color: #e68900; /* Darker*/
+}
+.contactt{
+    font-style: italic;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Architectural Designs</title>
+    <link rel="stylesheet" href="architecture.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Architectural Wonders Await You!</h1>
+            <p>Discover unique, world-class designs. Feel the difference!</p>
+        </header>
+
+        <section class="advertisements">
+            <div class="ad" onclick="showImages('Architecture_pic/luxury villa/villa.jpeg')">
+                <img src="Architecture_pic/luxury villa/villa.jpeg" alt="Modern Villa Design">
+                <div class="info">
+                    <h2>Modern Villas</h2>
+                    <p>Luxury meets innovation. Step inside your dream villa.</p>
+                    <button class="btn" onclick="window.location.href='archi_mordern.html';">Unveil the Magic</button>
+                </div>
+                <div id="modern-villa" class="additional-images"></div>
+            </div>
+
+            <div class="ad" onclick="showImages('luxury-apartments')">
+                <img src="Architecture_pic/apparment/appar 1.jpeg" alt="Luxury Apartments">
+                <div class="info">
+                    <h2>Luxury Apartments</h2>
+                    <p>Your perfect lifestyle, reimagined.</p>
+                    <button class="btn" onclick="window.location.href='appartment.html';">Explore Now</button>
+                </div>
+                <div id="luxury-apartments" class="additional-images"></div>
+            </div>
+
+            <div class="ad" onclick="showImages('eco-friendly')">
+                <img src="Architecture_pic/eco_friendly/eco 1.jpg" alt="Eco-Friendly Designs">
+                <div class="info">
+                    <h2>Eco-Friendly Designs</h2>
+                    <p>Beautiful, sustainable spaces to cherish for a lifetime.</p>
+                    <button class="btn" onclick="window.location.href='eco_friendly.html';">Go Green</button>
+                </div>
+                <div id="eco-friendly" class="additional-images"></div>
+            </div>
+
+            <div class="ad" onclick="showImages('commercial-spaces')">
+                <img src="Architecture_pic/commercial spaces/com 1.jpeg" alt="Commercial Spaces">
+                <div class="info">
+                    <h2>Commercial Spaces</h2>
+                    <p>Elevate your business environment with stunning designs.</p>
+                    <button class="btn" onclick="window.location.href='commercial_space.html';">Transform Your Space</button>
+                </div>
+                <div id="commercial-spaces" class="additional-images"></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 Exclusive Architecture. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

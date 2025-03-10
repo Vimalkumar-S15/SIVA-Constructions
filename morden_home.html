@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>BuildMaster Pro Construction Services</title>
+  <script>
+    document.title = "BuildMaster Pro Construction Services";
+  </script>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; }
+  </style>
+</head>
+<body>
+<section id="section-97f5a23c-fae1-42c9-b67a-861a2f287444"><htmlCode>
+<div id="root">
+  <section id="navbar_hero" class="relative min-h-screen bg-gradient-to-br from-blue-50 to-purple-50 overflow-hidden">
+    <!-- Navbar -->
+    <div x-data="{ isOpen: false }" class="relative z-50">
+      <nav class="container mx-auto px-4 py-6">
+        <div class="flex items-center justify-between">
+          <!-- Logo -->
+          <a href="#" class="text-3xl font-bold text-blue-600 font-heading flex items-center space-x-2">
+            <i class="fas fa-home animate-bounce-slow"></i>
+            <span>DreamHome</span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden lg:flex items-center space-x-8">
+            <a href="#services" class="text-gray-700 hover:text-blue-600 transition-colors duration-300">Services</a>
+            <a href="#projects" class="text-gray-700 hover:text-blue-600 transition-colors duration-300">Projects</a>
+            <a href="#process" class="text-gray-700 hover:text-blue-600 transition-colors duration-300">Process</a>
+            <a href="#testimonials" class="text-gray-700 hover:text-blue-600 transition-colors duration-300">Testimonials</a>
+            <a href="#contact" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition-all duration-300 transform hover:scale-105">
+              Get Started
+            </a>
+          </div>
+
+          <!-- Mobile menu button -->
+          <button type="button" @click="isOpen = !isOpen" class="lg:hidden text-gray-500 hover:text-gray-600 focus:outline-none focus:text-gray-600" aria-controls="mobile-menu" :aria-expanded="isOpen">
+            <i class="fas fa-bars text-2xl" x-show="!isOpen" x-cloak></i>
+            <i class="fas fa-times text-2xl" x-show="isOpen" x-cloak></i>
+          </button>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" 
+             class="lg:hidden" 
+             x-show="isOpen" 
+             x-cloak
+             x-transition:enter="transition ease-out duration-100 transform"
+             x-transition:enter-start="opacity-0 scale-95"
+             x-transition:enter-end="opacity-100 scale-100"
+             x-transition:leave="transition ease-in duration-75 transform"
+             x-transition:leave-start="opacity-100 scale-100"
+             x-transition:leave-end="opacity-0 scale-95"
+             @click.away="isOpen = false">
+          <div class="px-2 pt-2 pb-3 space-y-1 bg-white rounded-lg mt-4 shadow-lg">
+            <a href="#services" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded-md">Services</a>
+            <a href="#projects" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded-md">Projects</a>
+            <a href="#process" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded-md">Process</a>
+            <a href="#testimonials" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 rounded-md">Testimonials</a>
+            <a href="#contact" class="block px-3 py-2 bg-blue-600 text-white rounded-md text-center">Get Started</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="container mx-auto px-4 pt-20 pb-32">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="text-center lg:text-left space-y-8 animate-fade-in">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-heading text-gray-900 leading-tight">
+            Building Your <span class="text-blue-600">Dream Home</span> With Excellence
+          </h1>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0">
+            Transform your vision into reality with our expert home building services. Quality craftsmanship, innovative design, and exceptional attention to detail.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#contact" class="bg-blue-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 animate-bounce-slow">
+              Start Your Project
+            </a>
+            <a href="#portfolio" class="bg-white text-blue-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-50 transition-all duration-300 border-2 border-blue-600 animate-pulse-slow">
+              View Our Work
+            </a>
+          </div>
+        </div>
+        <div class="relative animate-slide-up">
+          <div class="absolute inset-0 bg-blue-200 rounded-full filter blur-3xl animate-pulse-slow opacity-20"></div>
+          <img src="https://placehold.co/600x400/EEE/31343C?text=Modern+Home" alt="Modern Home Building" class="relative rounded-3xl shadow-2xl transform hover:scale-105 transition-transform duration-500 animate-float">
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float"></div>
+    <div class="absolute bottom-0 left-0 w-64 h-64 bg-purple-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float"></div>
+  </section>
+</div>
+</htmlCode></section>
+<section id="section-f20353f6-987a-41db-87e1-92e4a9223ca8"><htmlCode>
+<div id="root">
+  <section id="featured_projects" class="py-24 bg-gradient-to-br from-blue-100 via-white to-purple-100 overflow-hidden">
+    <div class="container mx-auto px-4">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 animate-fade-in">
+        <h2 class="text-4xl font-bold font-heading text-gray-900 mb-4">
+          <span class="relative inline-block">
+            Featured Projects
+            <div class="absolute -bottom-2 left-0 w-full h-2 bg-blue-200 transform -skew-x-12"></div>
+          </span>
+        </h2>
+        <p class="text-xl text-gray-600">Explore our showcase of stunning custom homes that exemplify our commitment to excellence</p>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-8" x-data="{ activeProject: null }">
+        <!-- Project 1 -->
+        <div class="group relative rounded-2xl overflow-hidden transition-all duration-500 transform hover:scale-105 animate-fade-in"
+             @mouseenter="activeProject = 1" @mouseleave="activeProject = null">
+          <div class="aspect-w-4 aspect-h-3">
+            <img src="https://placehold.co/800x600/EEE/31343C?text=Luxury+Villa" alt="Luxury Villa Project" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              <h3 class="text-2xl font-bold text-white mb-2">Luxury Villa</h3>
+              <p class="text-gray-200 mb-4">Modern luxury meets timeless elegance</p>
+              <a href="#" class="inline-flex items-center text-white bg-blue-600 px-4 py-2 rounded-full hover:bg-blue-700 transition-colors duration-300">
+                <span>View Details</span>
+                <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="group relative rounded-2xl overflow-hidden transition-all duration-500 transform hover:scale-105 animate-fade-in delay-100"
+             @mouseenter="activeProject = 2" @mouseleave="activeProject = null">
+          <div class="aspect-w-4 aspect-h-3">
+            <img src="https://placehold.co/800x600/EEE/31343C?text=Modern+Estate" alt="Modern Estate Project" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              <h3 class="text-2xl font-bold text-white mb-2">Modern Estate</h3>
+              <p class="text-gray-200 mb-4">Contemporary design with smart features</p>
+              <a href="#" class="inline-flex items-center text-white bg-blue-600 px-4 py-2 rounded-full hover:bg-blue-700 transition-colors duration-300">
+                <span>View Details</span>
+                <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="group relative rounded-2xl overflow-hidden transition-all duration-500 transform hover:scale-105 animate-fade-in delay-200"
+             @mouseenter="activeProject = 3" @mouseleave="activeProject = null">
+          <div class="aspect-w-4 aspect-h-3">
+            <img src="https://placehold.co/800x600/EEE/31343C?text=Eco+Home" alt="Eco-Friendly Home Project" class="w-full h-full object-cover">
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+              <h3 class="text-2xl font-bold text-white mb-2">Eco-Friendly Home</h3>
+              <p class="text-gray-200 mb-4">Sustainable living without compromise</p>
+              <a href="#" class="inline-flex items-center text-white bg-blue-600 px-4 py-2 rounded-full hover:bg-blue-700 transition-colors duration-300">
+                <span>View Details</span>
+                <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- View All Projects Button -->
+      <div class="text-center mt-16 animate-fade-in">
+        <a href="#" class="inline-flex items-center px-8 py-4 text-lg font-semibold text-white bg-blue-600 rounded-full hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 group">
+          <span>View All Projects</span>
+          <i class="fas fa-long-arrow-alt-right ml-2 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-20 left-0 w-64 h-64 bg-blue-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float"></div>
+    <div class="absolute bottom-20 right-0 w-64 h-64 bg-purple-400 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float delay-150"></div>
+  </section>
+</div>
+</htmlCode></section>
+<section id="section-582d0cab-9d34-48f8-bdc4-d5c302cf71fa"><htmlCode>
+<div id="root">
+  <section id="our_services" class="py-24 bg-gradient-to-br from-purple-50 via-white to-blue-50 overflow-hidden relative">
+    <div class="container mx-auto px-4">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 animate-fade-in">
+        <h2 class="text-4xl font-bold font-heading text-gray-900 mb-4">
+          <span class="relative inline-block">
+            Our Premium Services
+            <div class="absolute -bottom-2 left-0 w-full h-2 bg-purple-200 transform -skew-x-12"></div>
+          </span>
+        </h2>
+        <p class="text-xl text-gray-600">Comprehensive home building solutions tailored to your dreams</p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-8" x-data="{ activeCard: null }">
+        <!-- Service Card 1 -->
+        <div class="group bg-white rounded-3xl p-8 hover:bg-gradient-to-br from-blue-500 to-purple-600 transition-all duration-500 transform hover:-translate-y-2 animate-fade-in"
+             @mouseenter="activeCard = 1" @mouseleave="activeCard = null">
+          <div class="h-16 w-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors duration-300">
+            <i class="fas fa-home text-3xl text-blue-600 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-4 text-gray-900 group-hover:text-white transition-colors duration-300">Custom Home Design</h3>
+          <p class="text-gray-600 group-hover:text-white/90 transition-colors duration-300 mb-6">Create your perfect living space with our expert architectural design team.</p>
+          <a href="#" class="inline-flex items-center text-blue-600 group-hover:text-white transition-colors duration-300">
+            Learn More <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="group bg-white rounded-3xl p-8 hover:bg-gradient-to-br from-purple-500 to-pink-600 transition-all duration-500 transform hover:-translate-y-2 animate-fade-in delay-100">
+          <div class="h-16 w-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors duration-300">
+            <i class="fas fa-tools text-3xl text-purple-600 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-4 text-gray-900 group-hover:text-white transition-colors duration-300">Construction</h3>
+          <p class="text-gray-600 group-hover:text-white/90 transition-colors duration-300 mb-6">Professional construction services with attention to every detail.</p>
+          <a href="#" class="inline-flex items-center text-purple-600 group-hover:text-white transition-colors duration-300">
+            Learn More <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+          </a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="group bg-white rounded-3xl p-8 hover:bg-gradient-to-br from-pink-500 to-orange-600 transition-all duration-500 transform hover:-translate-y-2 animate-fade-in delay-200">
+          <div class="h-16 w-16 bg-pink-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors duration-300">
+            <i class="fas fa-paint-brush text-3xl text-pink-600 group-hover:text-white transition-colors duration-300"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-4 text-gray-900 group-hover:text-white transition-colors duration-300">Interior Design</h3>
+          <p class="text-gray-600 group-hover:text-white/90 transition-colors duration-300 mb-6">Transform your space with our expert interior design services.</p>
+          <a href="#" class="inline-flex items-center text-pink-600 group-hover:text-white transition-colors duration-300">
+            Learn More <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform duration-300"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Additional Features -->
+      <div class="mt-16 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl animate-fade-in">
+          <i class="fas fa-check-circle text-green-500 text-xl"></i>
+          <span class="text-gray-700">Free Consultation</span>
+        </div>
+        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl animate-fade-in delay-100">
+          <i class="fas fa-clock text-blue-500 text-xl"></i>
+          <span class="text-gray-700">24/7 Support</span>
+        </div>
+        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl animate-fade-in delay-200">
+          <i class="fas fa-shield-alt text-purple-500 text-xl"></i>
+          <span class="text-gray-700">10 Year Warranty</span>
+        </div>
+        <div class="flex items-center space-x-3 bg-white p-4 rounded-xl animate-fade-in delay-300">
+          <i class="fas fa-dollar-sign text-green-500 text-xl"></i>
+          <span class="text-gray-700">Flexible Financing</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-0 right-0 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float delay-150"></div>
+  </section>
+</div>
+</htmlCode></section>
+<section id="section-f346deae-b927-4825-9f00-6a25828b9e52"><htmlCode>
+<div id="root">
+  <section id="why_choose_us" class="py-24 bg-gradient-to-br from-blue-50 via-white to-purple-50 overflow-hidden relative">
+    <div class="container mx-auto px-4">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 animate-fade-in">
+        <h2 class="text-4xl font-bold font-heading text-gray-900 mb-4">
+          <span class="relative inline-block">
+            Why Choose Us
+            <div class="absolute -bottom-2 left-0 w-full h-2 bg-orange-200 transform -skew-x-12"></div>
+          </span>
+        </h2>
+        <p class="text-xl text-gray-600">Experience excellence in every aspect of home building</p>
+      </div>
+
+      <!-- Main Content Grid -->
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <!-- Left Side - Image -->
+        <div class="relative animate-float order-2 lg:order-1">
+          <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-400 rounded-3xl rotate-3 opacity-20 transform-gpu animate-pulse-slow"></div>
+          <img src="https://placehold.co/800x600/EEE/31343C?text=Quality+Construction" alt="Construction Excellence" class="relative rounded-3xl w-full transform hover:scale-105 transition-transform duration-500">
+        </div>
+
+        <!-- Right Side - Features -->
+        <div class="space-y-8 order-1 lg:order-2">
+          <!-- Feature 1 -->
+          <div class="group bg-white/80 backdrop-blur-lg rounded-2xl p-6 transform transition-all duration-300 hover:-translate-y-2 animate-fade-in hover:bg-gradient-to-r from-blue-500 to-purple-500">
+            <div class="flex items-start space-x-4">
+              <div class="h-12 w-12 bg-blue-100 rounded-xl flex items-center justify-center group-hover:bg-white/20 transition-colors duration-300">
+                <i class="fas fa-medal text-2xl text-blue-600 group-hover:text-white transition-colors duration-300"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-gray-900 group-hover:text-white transition-colors duration-300">Award-Winning Quality</h3>
+                <p class="text-gray-600 group-hover:text-white/90 transition-colors duration-300">Recognized excellence in home construction and design.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="group bg-white/80 backdrop-blur-lg rounded-2xl p-6 transform transition-all duration-300 hover:-translate-y-2 animate-fade-in delay-100 hover:bg-gradient-to-r from-purple-500 to-pink-500">
+            <div class="flex items-start space-x-4">
+              <div class="h-12 w-12 bg-purple-100 rounded-xl flex items-center justify-center group-hover:bg-white/20 transition-colors duration-300">
+                <i class="fas fa-clock text-2xl text-purple-600 group-hover:text-white transition-colors duration-300"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-gray-900 group-hover:text-white transition-colors duration-300">On-Time Delivery</h3>
+                <p class="text-gray-600 group-hover:text-white/90 transition-colors duration-300">Committed to meeting deadlines without compromising quality.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="group bg-white/80 backdrop-blur-lg rounded-2xl p-6 transform transition-all duration-300 hover:-translate-y-2 animate-fade-in delay-200 hover:bg-gradient-to-r from-pink-500 to-orange-500">
+            <div class="flex items-start space-x-4">
+              <div class="h-12 w-12 bg-pink-100 rounded-xl flex items-center justify-center group-hover:bg-white/20 transition-colors duration-300">
+                <i class="fas fa-hand-holding-heart text-2xl text-pink-600 group-hover:text-white transition-colors duration-300"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold mb-2 text-gray-900 group-hover:text-white transition-colors duration-300">Customer Satisfaction</h3>
+                <p class="text-gray-600 group-hover:text-white/90 transition-colors duration-300">Your happiness is our top priority throughout the process.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Section -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20">
+        <div class="text-center animate-fade-in">
+          <div class="text-4xl font-bold text-blue-600 mb-2 animate-bounce-slow">25+</div>
+          <div class="text-gray-600">Years Experience</div>
+        </div>
+        <div class="text-center animate-fade-in delay-100">
+          <div class="text-4xl font-bold text-purple-600 mb-2 animate-bounce-slow">500+</div>
+          <div class="text-gray-600">Projects Completed</div>
+        </div>
+        <div class="text-center animate-fade-in delay-200">
+          <div class="text-4xl font-bold text-pink-600 mb-2 animate-bounce-slow">100%</div>
+          <div class="text-gray-600">Client Satisfaction</div>
+        </div>
+        <div class="text-center animate-fade-in delay-300">
+          <div class="text-4xl font-bold text-orange-600 mb-2 animate-bounce-slow">50+</div>
+          <div class="text-gray-600">Expert Team</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-0 right-0 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float delay-150"></div>
+  </section>
+</div>
+</htmlCode></section>
+<section id="section-6eefd2f3-7bf5-4d62-8c3d-fe1f222d1438"><htmlCode>
+<div id="root">
+  <section id="process_showcase" class="py-24 bg-gradient-to-br from-blue-50 via-white to-purple-50 overflow-hidden relative">
+    <div class="container mx-auto px-4">
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-20 animate-fade-in">
+        <h2 class="text-4xl font-bold font-heading text-gray-900 mb-4">
+          <span class="relative inline-block">
+            Our Building Process
+            <div class="absolute -bottom-2 left-0 w-full h-2 bg-blue-200 transform -skew-x-12"></div>
+          </span>
+        </h2>
+        <p class="text-xl text-gray-600">A seamless journey from concept to completion</p>
+      </div>
+
+      <!-- Process Timeline -->
+      <div class="relative">
+        <!-- Timeline Line -->
+        <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-blue-400 via-purple-400 to-pink-400"></div>
+
+        <!-- Process Steps -->
+        <div class="space-y-24">
+          <!-- Step 1 -->
+          <div class="relative group" x-data="{ isVisible: false }" x-intersect="isVisible = true">
+            <div class="flex items-center justify-center mb-8">
+              <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold z-10 transform group-hover:scale-110 transition-transform duration-300">1</div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+              <div class="text-right md:pr-12" x-show="isVisible" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-x-[-50px]" x-transition:enter-end="opacity-100 translate-x-0">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Initial Consultation</h3>
+                <p class="text-gray-600">We discuss your vision, requirements, and budget to create a perfect plan for your dream home.</p>
+              </div>
+              <div class="relative group transform hover:scale-105 transition-transform duration-300" x-show="isVisible" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-x-[50px]" x-transition:enter-end="opacity-100 translate-x-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-400 rounded-2xl rotate-3 opacity-20 group-hover:opacity-30 transition-opacity duration-300"></div>
+                <img src="https://placehold.co/600x400/EEE/31343C?text=Consultation" alt="Consultation Process" class="rounded-2xl relative">
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="relative group" x-data="{ isVisible: false }" x-intersect="isVisible = true">
+            <div class="flex items-center justify-center mb-8">
+              <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold z-10 transform group-hover:scale-110 transition-transform duration-300">2</div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+              <div class="relative group transform hover:scale-105 transition-transform duration-300 md:order-first" x-show="isVisible" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-x-[-50px]" x-transition:enter-end="opacity-100 translate-x-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-purple-400 to-pink-400 rounded-2xl rotate-3 opacity-20 group-hover:opacity-30 transition-opacity duration-300"></div>
+                <img src="https://placehold.co/600x400/EEE/31343C?text=Design" alt="Design Process" class="rounded-2xl relative">
+              </div>
+              <div class="text-left md:pl-12" x-show="isVisible" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-x-[50px]" x-transition:enter-end="opacity-100 translate-x-0">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Design & Planning</h3>
+                <p class="text-gray-600">Our expert architects create detailed plans and 3D visualizations of your future home.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="relative group" x-data="{ isVisible: false }" x-intersect="isVisible = true">
+            <div class="flex items-center justify-center mb-8">
+              <div class="w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold z-10 transform group-hover:scale-110 transition-transform duration-300">3</div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+              <div class="text-right md:pr-12" x-show="isVisible" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-x-[-50px]" x-transition:enter-end="opacity-100 translate-x-0">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Construction</h3>
+                <p class="text-gray-600">Our skilled team brings your vision to life with precision and attention to detail.</p>
+              </div>
+              <div class="relative group transform hover:scale-105 transition-transform duration-300" x-show="isVisible" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-x-[50px]" x-transition:enter-end="opacity-100 translate-x-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-pink-400 to-orange-400 rounded-2xl rotate-3 opacity-20 group-hover:opacity-30 transition-opacity duration-300"></div>
+                <img src="https://placehold.co/600x400/EEE/31343C?text=Construction" alt="Construction Process" class="rounded-2xl relative">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="absolute top-0 right-0 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-float delay-150"></div>
+  </section>
+</div>
+</htmlCode></section>
+<section id="section-a9214a25-3a97-4fb6-a81b-0ec27237500d">null</section>
+<section id="section-7487a69e-ddc4-47d9-8a17-da7888891de8">null</section>
+<section id="section-b3a621c4-0e90-4249-b982-b5e6f31d344b">null</section>
+<section id="section-fddcfd52-9a70-4783-a0ab-cb82d948163e">null</section>
+</body>
+</html>
