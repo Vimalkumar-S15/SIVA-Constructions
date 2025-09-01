@@ -174,3 +174,28 @@ footer {
         transform: translateY(0);
     }
 }
+
+
+
+
+
+.back-btn-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.back-btn {
+    background: #ff5e5e;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #e64545;
+    transform: scale(1.05);
+}

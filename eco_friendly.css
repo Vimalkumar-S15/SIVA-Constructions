@@ -1,190 +1,286 @@
-/* General Reset */
+/* === General Reset === */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: 'Arial', sans-serif;
-    background-color: #f0f0f0;
-    color: #333;
-    text-align: center;
-    overflow-x: hidden;
-    transition: all 0.3s ease-in-out;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  text-align: center;
+  overflow-x: hidden;
+  transition: all 0.3s ease-in-out;
 }
 
+/* === Header === */
 header {
-    position: relative;
-    z-index: 10;
-    margin-top: 50px;
-    margin-bottom: 40px;
-    color: #0a0536;
+  position: relative;
+  z-index: 10;
+  margin-top: 60px;
+  margin-bottom: 40px;
+  color: #0a0536;
 }
 
 .heading {
-    font-size: 60px;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 5px;
-    animation: fadeInText 2s ease-out;
+  font-size: 60px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  animation: fadeInText 2s ease-out;
 }
 
 .subheading {
-    font-size: 20px;
-    color: rgba(55, 50, 131, 0.8);
-    margin-top: 20px;
-    animation: fadeInText 3s ease-out;
+  font-size: 20px;
+  color: rgba(55, 50, 131, 0.8);
+  margin-top: 20px;
+  animation: fadeInText 3s ease-out;
 }
 
-/* Image Gallery Layout */
+/* === Image Gallery === */
 .image-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 30px;
-    padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 30px;
 }
 
 .image-item {
-    position: relative;
-    overflow: hidden;
-    border-radius: 15px;
-    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
-    cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .image-item:hover {
-    transform: scale(1.05);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
 .image-item img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-    filter: brightness(0.7);
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  filter: brightness(0.7);
 }
 
 .image-item:hover img {
-    transform: scale(1.1);
-    filter: brightness(1);
+  transform: scale(1.1);
+  filter: brightness(1);
 }
 
 .caption {
-    position: absolute;
-    bottom: 20px;
-    left: 0;
-    right: 0;
-    color: white;
-    font-size: 24px;
-    font-weight: bold;
-    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.6);
-    background: rgba(0, 0, 0, 0.5);
-    padding: 10px;
-    text-align: center;
-    border-bottom-left-radius: 15px;
-    border-bottom-right-radius: 15px;
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.3s ease, transform 0.3s ease;
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.6);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  text-align: center;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
 .image-item:hover .caption {
-    opacity: 1;
-    transform: translateY(0);
+  opacity: 1;
+  transform: translateY(0);
 }
 
-/* Lightbox Styles */
+/* === Lightbox === */
 .lightbox {
-    display: none;
-    position: fixed;
-    z-index: 1000;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.8);
-    align-items: center;
-    justify-content: center;
-    transition: opacity 0.3s ease;
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
 }
 
 .lightbox img {
-    max-width: 90%;
-    max-height: 90%;
-    margin: auto;
-    animation: fadeInImage 0.5s ease;
+  max-width: 90%;
+  max-height: 90%;
+  margin: auto;
+  animation: fadeInImage 0.5s ease;
 }
 
 .close-btn {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    font-size: 40px;
-    color: white;
-    background-color: transparent;
-    border: none;
-    cursor: pointer;
-    transition: color 0.3s ease;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 40px;
+  color: white;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
 }
 
 .close-btn:hover {
-    color: #e67e22;
+  color: #e67e22;
 }
 
 .enquire-btn {
-    position: absolute;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background-color: #e67e22;
-    color: white;
-    padding: 15px 30px;
-    border: none;
-    border-radius: 5px;
-    font-size: 18px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-    z-index: 1100;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #e67e22;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  z-index: 1100;
 }
 
 .enquire-btn:hover {
-    background-color: #d35400;
+  background-color: #d35400;
 }
 
-@keyframes fadeInText {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes fadeInImage {
-    from {
-        opacity: 0;
-    }
-    to {
-        opacity: 1;
-    }
-}
-
+/* === Footer === */
 footer button {
-    background-color: #e67e22;
-    border: none;
-    padding: 15px 40px;
-    font-size: 18px;
-    color: white;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+  background-color: #e67e22;
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
 }
 
 footer button:hover {
-    background-color: #d35400;
+  background-color: #d35400;
+}
+
+/* === Animations === */
+@keyframes fadeInText {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInImage {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ✅ MOBILE ONLY MENU BAR (Hide in PC) */
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: #1a2634;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 1001;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 60px;
+    right: 10px;
+    background-color: #1a2634;
+    width: 200px;
+    max-height: 0;
+    overflow-y: hidden;
+    transition: max-height 0.4s ease;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    display: flex;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .nav-links::-webkit-scrollbar-thumb {
+    background-color: #e67e22;
+    border-radius: 4px;
+  }
+
+  .nav-links li {
+    padding: 10px 0;
+    text-align: right;
+  }
+
+  .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+  }
+
+  .nav-links li a:hover {
+    color: #e67e22;
+  }
+
+  .heading {
+    font-size: 36px;
+  }
+
+  .subheading {
+    font-size: 16px;
+  }
+
+  .image-gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .image-item img {
+    height: 200px;
+  }
 }

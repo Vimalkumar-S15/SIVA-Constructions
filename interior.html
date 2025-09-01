@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Interior Design Gallery</title>
     <link rel="stylesheet" href="interior.css">
+    <link rel="icon" href="logofavicon/logo.png" type="image/x-icon">
 </head>
 <body>
     <div class="container">
@@ -19,7 +20,7 @@
                 <div class="info">
                     <h2>Living Room</h2>
                     <p>Elegant and cozy spaces for your home.</p>
-                    <button class="btn" onclick="window.location.href='interior_living_room.html';">Unveil the Magic</button>
+                    <button class="btn" onclick="window.location.href='interior_living_room.html'; event.stopPropagation();">Unveil the Magic</button>
                 </div>
             </div>
 
@@ -28,7 +29,7 @@
                 <div class="info">
                     <h2>Bedroom</h2>
                     <p>Relax and recharge in style with our bedroom designs.</p>
-                    <button class="btn" onclick="window.location.href='interior_bedroom.html';">Explore Now</button>
+                    <button class="btn" onclick="window.location.href='interior_bedroom.html'; event.stopPropagation();">Explore Now</button>
                 </div>
             </div>
 
@@ -37,7 +38,7 @@
                 <div class="info">
                     <h2>Kitchen</h2>
                     <p>Modern, functional, and stylish kitchen spaces.</p>
-                    <button class="btn" onclick="window.location.href='interior_kitchen.html';">Discover More</button>
+                    <button class="btn" onclick="window.location.href='interior_kitchen.html'; event.stopPropagation();">Discover More</button>
                 </div>
             </div>
 
@@ -46,10 +47,15 @@
                 <div class="info">
                     <h2>Bathroom</h2>
                     <p>Stylish and serene bathroom interiors.</p>
-                    <button class="btn" onclick="window.location.href='interior_bathroom.html';">Transform Your Space</button>
+                    <button class="btn" onclick="window.location.href='interior_bathroom.html'; event.stopPropagation();">Transform Your Space</button>
                 </div>
             </div>
         </section>
+
+        <!-- 🔙 Go Back Button -->
+        <div style="text-align:center; margin: 20px 0;">
+            <button class="btn" onclick="window.history.back()">⬅ Go Back</button>
+        </div>
 
         <footer>
             <p>&copy; 2024 Interior Designs. All rights reserved.</p>

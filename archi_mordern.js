@@ -12,7 +12,7 @@ document.querySelectorAll('.image-item').forEach(item => {
 
         // Update the 'Do you need this structure?' button to send an email with the image
         enquireBtn.onclick = function() {
-            window.location.href = `mailto:example@example.com?subject=Enquiry%20about%20structure&body=I%20am%20interested%20in%20this%20structure:%20${imgSrc}`;
+            window.location.href = `mailto:vimalkumar.s1510@gmail.com?subject=Enquiry%20about%20structure&body=I%20am%20interested%20in%20this%20structure:%20${imgSrc}`;
         };
     });
 });
