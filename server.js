@@ -11,7 +11,7 @@ const pool = new Pool({
   user: 'postgres',
   host: 'localhost',
   database: 'vk_group',
-  password: '{}', // <-- REPLACE with your password
+  password: '{}', 
   port: 5432,
 });
 
