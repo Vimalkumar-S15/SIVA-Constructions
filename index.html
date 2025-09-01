@@ -527,18 +527,37 @@
     const ctx = confettiCanvas.getContext("2d");
     let animationId = null;
 
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      
-      // Show the popup
-      popupOverlay.style.display = "flex";
-      
-      // Launch confetti
-      launchConfetti();
-      
-      // Reset form
-      form.reset();
+    form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  try {
+    const response = await fetch("http://localhost:3000/submit-contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, email, message }),
     });
+
+    const result = await response.json();
+    console.log("Server response:", result);
+
+    if (result.success) {
+      // ✅ Show popup + confetti only if DB insert worked
+      popupOverlay.style.display = "flex";
+      launchConfetti();
+      form.reset();
+    } else {
+      alert("Error: " + result.message);
+    }
+  } catch (err) {
+    console.error("Request failed:", err);
+    alert("Failed to send message. Please try again.");
+  }
+});
+
 
     // Close popup
     closePopup.addEventListener("click", () => {
