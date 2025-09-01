@@ -7,111 +7,72 @@
   <link rel="stylesheet" href="home.css" />
   <link rel="icon" type="image/png" href="logofavicon/logo.png" />
 
+  <!-- ✅ SEO Meta Tags -->
+  <meta name="description" content="SIVA Constructions - Trusted construction company in Tamil Nadu. We specialize in home construction, luxury villas, eco-friendly houses, renovations, interiors, and commercial projects.">
+  <meta name="keywords" content="construction company in Tamil Nadu, house construction, luxury villas, eco-friendly houses, interior design, commercial buildings, home builders">
+  <meta name="author" content="SIVA Constructions">
+
   <style>
     :root { --nav-h: 70px; }
 
     /* Global helpers for fixed nav */
     html { scroll-behavior: smooth; }
-    body { padding-top: var(--nav-h); }         /* push content below fixed nav */
-    header, section { scroll-margin-top: calc(var(--nav-h) + 10px); } /* anchor offset */
+    body { padding-top: var(--nav-h); }
+    header, section { scroll-margin-top: calc(var(--nav-h) + 10px); }
 
     /* Navbar */
     .navbar {
-      position: fixed;            /* ✅ stays on top while scrolling */
-      top: 0;
-      left: 0;
+      position: fixed;
+      top: 0; left: 0;
       width: 100%;
       height: var(--nav-h);
       background: #1a1a1a;
       color: white;
       padding: 10px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+      display: flex; align-items: center; justify-content: space-between;
       flex-wrap: wrap;
-      z-index: 1000;              /* above everything */
+      z-index: 1000;
       box-shadow: 0 2px 10px rgba(0,0,0,0.25);
     }
-
     .navbar .logo {
-      display: flex;
-      align-items: center;
-      font-size: 1.5rem;
-      font-weight: bold;
-      gap: 8px;
-      text-decoration: none;      /* looks like brand, not a link */
-      color: white;
+      display: flex; align-items: center;
+      font-size: 1.5rem; font-weight: bold; gap: 8px;
+      text-decoration: none; color: white;
       user-select: none;
     }
-
-    .navbar .logo img {
-      height: 35px;
-      width: 35px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-
+    .navbar .logo img { height: 35px; width: 35px; border-radius: 50%; object-fit: cover; }
     .navbar ul.nav-links {
-      list-style: none;
-      display: flex;
-      gap: 20px;
-      margin: 0;
-      padding: 0;
-      align-items: center;
-      transition: right 0.3s, opacity 0.3s;
+      list-style: none; display: flex; gap: 20px; margin: 0; padding: 0;
+      align-items: center; transition: right 0.3s, opacity 0.3s;
     }
-    .navbar ul.nav-links li a {
-      color: white;
-      text-decoration: none;
-    }
+    .navbar ul.nav-links li a { color: white; text-decoration: none; }
 
     .navbar .menu-toggle {
-      display: none;
-      font-size: 2rem;
-      cursor: pointer;
-      background: transparent;
-      border: none;
-      position: absolute;
-      top: 15px;
-      right: 20px;
-      z-index: 101;
-      color: #ff6600;
-      transition: color 0.3s;
+      display: none; font-size: 2rem; cursor: pointer;
+      background: transparent; border: none;
+      position: absolute; top: 15px; right: 20px;
+      z-index: 101; color: #ff6600; transition: color 0.3s;
     }
     .navbar .menu-toggle.active { color: #fff; }
 
     /* CTA button */
     .cta-button {
-      display: inline-block;
-      padding: 10px 20px;
-      background: #ff6600;
-      color: white;
-      text-decoration: none;
-      border-radius: 5px;
-      margin-top: 15px;
-      font-weight: bold;
+      display: inline-block; padding: 10px 20px;
+      background: #ff6600; color: white; text-decoration: none;
+      border-radius: 5px; margin-top: 15px; font-weight: bold;
       transition: background 0.2s;
     }
     .cta-button:hover { background: #e65200; }
 
     /* Footer styling */
     .footer-section {
-      background: #222;
-      color: #fff;
-      padding: 50px 20px;
+      background: #222; color: #fff; padding: 50px 20px;
     }
     .footer-container {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      max-width: 1200px;
-      margin: auto;
+      display: flex; justify-content: space-between; flex-wrap: wrap;
+      max-width: 1200px; margin: auto;
     }
-    .footer-left, .footer-center, .footer-right {
-      flex: 1;
-      min-width: 250px;
-      margin-bottom: 20px;
-    }
+    .footer-left, .footer-center, .footer-right { flex: 1; min-width: 250px; margin-bottom: 20px; }
     .footer-left h3, .footer-center h3, .footer-right h3 { margin-bottom: 15px; color: #ff6600; }
     .footer-left p, .footer-center p, .footer-right p, .footer-right a {
       color: #fff; line-height: 1.6; text-decoration: none;
@@ -136,30 +97,19 @@
     }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px);} to { opacity: 1; transform: translateY(0);} }
 
-    /* Responsive Navbar for Mobile */
+    /* Responsive Navbar */
     @media (max-width: 768px) {
       .navbar { padding: 10px 16px; }
       .navbar .logo { font-size: 1.2rem; }
       .navbar .menu-toggle { display: block; }
 
       .navbar ul.nav-links {
-        flex-direction: column;
-        position: fixed;
-        top: 0;
-        right: -300px;            /* hidden by default */
-        width: 70vw;
-        height: 100vh;
-        background: #232323;
-        padding-top: var(--nav-h);
-        gap: 0;
-        opacity: 0;
-        z-index: 1000;
-        box-shadow: -2px 0 24px rgba(0,0,0,0.24);
+        flex-direction: column; position: fixed; top: 0; right: -300px;
+        width: 70vw; height: 100vh; background: #232323; padding-top: var(--nav-h);
+        gap: 0; opacity: 0; z-index: 1000; box-shadow: -2px 0 24px rgba(0,0,0,0.24);
       }
       .navbar ul.nav-links.active {
-        right: 0;
-        opacity: 1;
-        display: flex;
+        right: 0; opacity: 1; display: flex;
         animation: slideInRight 0.3s cubic-bezier(.25,.8,.25,1);
       }
       @keyframes slideInRight { 0% {right: -300px; opacity: 0;} 100% {right: 0; opacity: 1;} }
@@ -171,24 +121,18 @@
 
     /* Confetti Canvas */
     #confetti-canvas {
-      position: fixed;
-      pointer-events: none;
-      left: 0; top: 0;
-      width: 100vw; height: 100vh;
-      z-index: 9999;
-      display: block;
+      position: fixed; pointer-events: none; left: 0; top: 0;
+      width: 100vw; height: 100vh; z-index: 9999; display: block;
     }
   </style>
 </head>
 <body>
-  <!-- Navigation Section -->
+  <!-- Navigation -->
   <nav class="navbar">
-    <!-- ✅ Logo goes to home header -->
     <a href="#header" class="logo">
       <img src="logofavicon/logo.png" alt="SIVA Constructions Logo" />
       SIVA CONSTRUCTIONS
     </a>
-
     <button class="menu-toggle" id="mobile-menu">☰</button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#header">Home</a></li>
@@ -201,7 +145,7 @@
     </ul>
   </nav>
 
-  <!-- Header Section -->
+  <!-- Header -->
   <header class="header-section" id="header">
     <div class="container">
       <h1 class="head">Crafting the Home of Your Dreams!</h1>
@@ -210,7 +154,7 @@
     </div>
   </header>
 
-  <!-- Services Section -->
+  <!-- Services -->
   <section id="services">
     <div class="container">
       <h2>Our Signature Services</h2>
@@ -240,7 +184,7 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
+  <!-- Projects -->
   <section id="projects">
     <div class="container">
       <h2>Our Masterpieces</h2>
@@ -267,7 +211,7 @@
     </div>
   </section>
 
-  <!-- Call to Action -->
+  <!-- CTA -->
   <section class="cta-section">
     <div class="container">
       <h2>Ready to Make Your Dream a Reality?</h2>
@@ -276,7 +220,7 @@
     </div>
   </section>
 
-  <!-- Testimonials Section -->
+  <!-- Testimonials -->
   <section id="testimonials">
     <div class="container">
       <h2>Our Clients Love Us!</h2>
@@ -293,15 +237,43 @@
     </div>
   </section>
 
-  <!-- About Us Section -->
+  <!-- About Us -->
   <section id="about-us">
     <div class="container">
       <h2>About Us</h2>
       <p>With over 20 years of expertise in building exceptional homes, we are dedicated to turning your vision into reality. Our passion for creativity and excellence drives every project we undertake!</p>
+
+      <!-- ✅ SEO Content -->
+      <div class="seo-content">
+        <p>
+          At <strong>SIVA Constructions</strong>, we specialize in delivering
+          top-quality <em>home construction, architectural design, and interior
+          design services</em> across Tamil Nadu. With years of experience in the
+          construction industry, our team is committed to creating sustainable,
+          durable, and aesthetically beautiful homes that reflect your unique
+          lifestyle. Whether you are looking for <strong>modern family homes</strong>,
+          <strong>luxury villas</strong>, or <strong>eco-friendly houses</strong>,
+          our expert builders and architects provide innovative solutions tailored
+          to your budget and vision.
+        </p>
+        <p>
+          As a trusted <em>construction company in Tamil Nadu</em>, we focus on
+          precision, safety, and long-lasting quality in every project. From
+          initial planning and architectural drawings to interior finishing, SIVA
+          Constructions is your one-stop solution for building the home of your
+          dreams. Our satisfied clients value our attention to detail, transparent
+          process, and on-time project delivery. Choose us for
+          <strong>house construction services, renovation projects, commercial
+          buildings,</strong> and <strong>customized interiors</strong> designed
+          with passion and expertise. Partner with SIVA Constructions today and
+          bring your dream home to life with elegance, comfort, and modern
+          functionality.
+        </p>
+      </div>
     </div>
   </section>
 
-  <!-- FAQ Section -->
+  <!-- FAQ -->
   <section id="faq">
     <div class="container">
       <h2>Have Questions? We’ve Got Answers!</h2>
@@ -316,7 +288,7 @@
     </div>
   </section>
 
-  <!-- Contact Form -->
+  <!-- Contact -->
   <section id="contact">
     <div class="contains">
       <h2>Contact Us Today!</h2>
@@ -337,15 +309,12 @@
       </form>
       <div id="successMessage">✅ Message Submitted Successfully!</div>
     </div>
-
-    <!-- Confetti Canvas -->
     <canvas id="confetti-canvas"></canvas>
   </section>
 
   <!-- Footer -->
   <footer class="footer-section">
     <div class="footer-container">
-      <!-- Left -->
       <div class="footer-left">
         <h3>SIVA CONSTRUCTIONS</h3>
         <p>19/104H1 Abc St, Xyz 105</p>
@@ -356,8 +325,6 @@
           </a>
         </p>
       </div>
-
-      <!-- Center -->
       <div class="footer-center">
         <h3>Quick Links</h3>
         <ul style="list-style:none; padding:0; line-height:1.8;">
@@ -370,8 +337,6 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
-
-      <!-- Right -->
       <div class="footer-right">
         <h3>Connect With Us</h3>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
@@ -383,90 +348,109 @@
             <i class="fas fa-envelope"></i> Gmail
           </a>
         </div>
-        <!-- Map Embed -->
         <div class="map-container" style="margin-top:15px;">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.323935382394!2d76.74406437412972!3d11.347302048406272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba895d9aecc6f15%3A0x4cb38fc3e45d70a4!2sSiva%20Home%20Builders!5e1!3m2!1sen!2sin!4v1756554540893!5m2!1sen!2sin"
-            width="100%" height="200" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy">
+                    <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.323935382394!2d76.74406437412972!3d11.347302048406272!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba895d9aecc6f15%3A0x4cb38fc3e45d70a4!2sSiva%20Home%20Builders!5e0!3m2!1sen!2sin!4v1693580800000!5m2!1sen!2sin" 
+            width="100%" 
+            height="200" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
       </div>
     </div>
-
-    <p class="footer-bottom">&copy; 2025 SIVA CONSTRUCTIONS. All rights reserved.</p>
+    <div class="footer-bottom">
+      <p>© 2025 SIVA Constructions. All Rights Reserved.</p>
+    </div>
   </footer>
 
-  <!-- Scripts -->
+  <!-- JavaScript -->
   <script>
-    /* ===== Mobile menu toggle ===== */
-    const menuBtn = document.getElementById('mobile-menu');
-    const navLinks = document.getElementById('nav-links');
-    menuBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-      menuBtn.classList.toggle('active');
-    });
-    // Close menu after clicking a link (mobile)
-    navLinks.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-        menuBtn.classList.remove('active');
-      });
+    // Mobile menu toggle
+    const menuToggle = document.getElementById("mobile-menu");
+    const navLinks = document.getElementById("nav-links");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+      menuToggle.classList.toggle("active");
     });
 
-    /* ===== Contact form confetti ===== */
-    const form = document.getElementById('contactForm');
-    const successMsg = document.getElementById('successMessage');
-    const canvas = document.getElementById("confetti-canvas");
-    const ctx = canvas.getContext("2d");
-    function sizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-    sizeCanvas();
-    window.addEventListener("resize", sizeCanvas);
+    // Contact form submission with confetti
+    const form = document.getElementById("contactForm");
+    const successMessage = document.getElementById("successMessage");
+    const confettiCanvas = document.getElementById("confetti-canvas");
+    const ctx = confettiCanvas.getContext("2d");
 
-    function launchConfetti(x, y) {
-      const particles = [];
-      const colors = [
-        "#ff0000","#ff7300","#ffea00","#47ff00","#00ffd5","#0066ff","#8c00ff","#ff00d4",
-        "#ffb3ba","#ffdfba","#ffffba","#baffc9","#bae1ff","#d4a5ff","#caffbf","#9bf6ff","#fdffb6","#ffd6a5","#ffadad"
-      ];
-      for (let i = 0; i < 400; i++) {
-        const angle = Math.random() * Math.PI * 2;
-        const speed = 2 + Math.random() * 7;
-        particles.push({
-          x, y,
-          width: Math.random() * 6 + 3,
-          height: Math.random() * 14 + 6,
-          color: colors[Math.floor(Math.random() * colors.length)],
-          vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed,
-          rotation: Math.random() * 360,
-          vr: Math.random() * 10 - 5,
-          life: 150
-        });
-      }
-      function frame() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        particles.forEach((p) => {
-          p.x += p.vx; p.y += p.vy; p.vy += 0.1; p.rotation += p.vr; p.life--;
-          ctx.save(); ctx.translate(p.x, p.y); ctx.rotate((p.rotation * Math.PI) / 180);
-          ctx.fillStyle = p.color; ctx.fillRect(-p.width/2, -p.height/2, p.width, p.height);
-          ctx.restore();
-        });
-        for (let i = particles.length - 1; i >= 0; i--) if (particles[i].life <= 0) particles.splice(i, 1);
-        if (particles.length > 0) requestAnimationFrame(frame); else ctx.clearRect(0, 0, canvas.width, canvas.height);
-      }
-      frame();
-    }
-
-    form.addEventListener('submit', (e) => {
+    form.addEventListener("submit", (e) => {
       e.preventDefault();
-      successMsg.style.display = "block";
-      const btn = document.getElementById("submitBtn");
-      const rect = btn.getBoundingClientRect();
-      const x = rect.left + rect.width / 2;
-      const y = rect.top + rect.height / 2;
-      launchConfetti(x, y);
-      setTimeout(() => { successMsg.style.display = "none"; }, 5000);
+      successMessage.style.display = "block";
+      launchConfetti();
       form.reset();
     });
+
+    // Confetti animation
+    function launchConfetti() {
+      const confettiCount = 150;
+      const confetti = [];
+      const colors = ["#ff6600", "#00bfff", "#32cd32", "#ff1493", "#ffd700"];
+
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+
+      for (let i = 0; i < confettiCount; i++) {
+        confetti.push({
+          x: Math.random() * confettiCanvas.width,
+          y: Math.random() * confettiCanvas.height - confettiCanvas.height,
+          r: Math.random() * 6 + 2,
+          d: Math.random() * confettiCount,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          tilt: Math.random() * 10 - 10,
+          tiltAngleIncremental: Math.random() * 0.07 + 0.05,
+          tiltAngle: 0,
+        });
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+        confetti.forEach((c) => {
+          ctx.beginPath();
+          ctx.lineWidth = c.r;
+          ctx.strokeStyle = c.color;
+          ctx.moveTo(c.x + c.tilt + c.r / 2, c.y);
+          ctx.lineTo(c.x + c.tilt, c.y + c.tilt + c.r / 2);
+          ctx.stroke();
+        });
+        update();
+      }
+
+      function update() {
+        confetti.forEach((c, i) => {
+          c.tiltAngle += c.tiltAngleIncremental;
+          c.y += (Math.cos(c.d) + 3 + c.r / 2) / 2;
+          c.x += Math.sin(c.d);
+          c.tilt = Math.sin(c.tiltAngle - i / 3) * 15;
+
+          if (c.y > confettiCanvas.height) {
+            confetti[i] = {
+              x: Math.random() * confettiCanvas.width,
+              y: -10,
+              r: c.r,
+              d: c.d,
+              color: c.color,
+              tilt: c.tilt,
+              tiltAngleIncremental: c.tiltAngleIncremental,
+              tiltAngle: c.tiltAngle,
+            };
+          }
+        });
+      }
+
+      (function animate() {
+        draw();
+        requestAnimationFrame(animate);
+      })();
+    }
   </script>
 </body>
 </html>
